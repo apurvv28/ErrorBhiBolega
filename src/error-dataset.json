@@ -1,0 +1,84 @@
+{
+  "errors": [
+    {
+      "regex": "SyntaxError: missing semicolon",
+      "en": "💥 Missing semicolon!  Your code's crying 😭",
+      "hi": "Arre bhai, line {{line}} pe ';' toh laga hi do!  Code rota hai, samajh rahe ho? 😭😂",
+      "fix": "Add a semicolon at the end of the statement.",
+      "severity": "medium",
+      "language": "javascript"
+    },
+    {
+      "regex": "TypeError: Cannot read property 'x' of undefined",
+      "en": "👻 You're trying to access 'x' of something that doesn't exist!  It's like looking for a ghost 👻",
+      "hi": "Abey!  'x'  kahan se laayega?  Pehle define to karo us cheez ko jiska 'x' chahiye!  👻  Line {{line}} dekh lo.",
+      "fix": "Check if the object is defined before accessing its properties.  Maybe use an if statement or optional chaining.",
+      "severity": "medium",
+      "language": "javascript"
+    },
+    {
+      "regex": "ModuleNotFoundError: No module named 'xyz'",
+      "en": "📦 Missing module!  Did you forget to install it? 🤔",
+      "hi": "Oye! 'xyz' module to install kiya hai na?  Nahi kiya toh `pip install xyz`  marao!  📦  Bhool gaye kya? 🤔",
+      "fix": "Install the missing module using `pip install xyz` (or the appropriate package manager for your environment).",
+      "severity": "medium",
+      "language": "python"
+    },
+    {
+      "regex": "ReferenceError: variable is not defined",
+      "en": "⚠️ Undeclared variable!  It's like a surprise guest who wasn't invited! 😱",
+      "hi": "Arre baba!  Yeh variable define kiya hai kya?  Achanak se kaise aa gaya?  😱 Line {{line}} check karo!",
+      "fix": "Declare the variable before using it.",
+      "severity": "medium",
+      "language": "javascript"
+    },
+    {
+      "regex": "404 Not Found",
+      "en": "💀 404 Error:  The page you're looking for is hiding! 🙈",
+      "hi": "404 Error:  Lagta hai yeh page chhupa hua hai!  🙈  Kahan dhund rahe ho?  Check the URL.",
+      "fix": "Verify the URL or check your server configuration.",
+      "severity": "low",
+      "language": "http"
+    },
+    {
+      "regex": "IndentationError: expected an indented block",
+      "en": "🐍 Python's angry!  Your indentation is all messed up! 😬",
+      "hi": "Saap (Python) naraaz hai!  Indentation sahi karo yaar!  😬  Space ya tab ka dhyaan rakho.",
+      "fix": "Correct the indentation according to Python's rules (4 spaces are recommended).",
+      "severity": "high",
+      "language": "python"
+    },
+    {
+      "regex": "EADDRINUSE: address already in use :::3000",
+      "en": "💥 Port 3000 is already occupied!  Someone else is using it! 😠",
+      "hi": "Arre bhai! Port 3000 pehle se hi busy hai!  Koi aur use kar raha hai! 😠  Dusra port try karo!",
+      "fix": "Change the port number in your server configuration or stop the process using the port.",
+      "severity": "medium",
+      "language": "node.js"
+    },
+    {
+      "regex": "TypeError: 'undefined' is not a function",
+      "en": "😵‍💫 You're trying to call a function that doesn't exist! It's like calling a ghost! 👻",
+      "hi": "Arey!  Yeh function define hai hi nahi!  👻  Kis function ko bula rahe ho?  Line {{line}} check karo!",
+      "fix": "Check if the variable you're calling as a function is actually a function.",
+      "severity": "high",
+      "language": "javascript"
+    },
+    {
+      "regex": "SyntaxError: Unexpected token '{\\}'",
+      "en": "🤯 Unexpected curly brace!  Your code is confused! 😵‍💫",
+      "hi": "Oye!  Yeh '{'  kahaan se aa gaya?  Code confused ho gaya hai! 😵‍💫  Line {{line}} dekh lo.",
+      "fix": "Check your code syntax around the curly braces.  Make sure they're properly paired and in the correct context.",
+      "severity": "medium",
+      "language": "javascript"
+    },
+    {
+      "regex": "Error: listen EACCES: permission denied :::80",
+      "en": "🔒 Permission denied!  You don't have the rights to use port 80! 👮‍♂️",
+      "hi": "Permission denied!  Port 80 use karne ki permission nahi hai! 👮‍♂️  Admin se baat karo ya dusra port use karo!",
+      "fix": "Run your server with administrator privileges or use a different port.",
+      "severity": "high",
+      "language": "node.js"
+    }
+  ]
+}
